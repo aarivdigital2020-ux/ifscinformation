@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
@@ -34,3 +35,7 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+=======
+# ifscinformation
+IFSC Information Portal is a Next.js, Prisma, and PostgreSQL-based web app to search IFSC codes, bank branches, MICR, address, and pincodes across India. It supports state, city, and bank-wise filtering with a fast, responsive UI. Built for scalability, SEO optimization, and future expansion with admin panel and RBI data integration.
+>>>>>>> 5fcb7db2a730cc816d41eeec3d0114fc36666430
